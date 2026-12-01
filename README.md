@@ -23,6 +23,7 @@ Eine smarte 96x8 LED-Matrix-Uhr basierend auf einem ESP32 und ESPHome, vollstän
 
 ---
 ### Produkt-Links
+**3× 4er-Modul zusammengesteckt = 12 Segmente / 96×8 Pixel**
 * **Punktmatrixanzeige MAX7219:** [Direkt-Link zu AliExpress](https://de.aliexpress.com/item/1005009023514906.html?channel=twinner)
 * **ESP32 Entwicklungsboard:** [Direkt-Link zu AliExpress]( https://de.aliexpress.com/item/1005007820190456.html?channel=twinner)
 

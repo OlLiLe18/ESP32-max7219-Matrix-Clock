@@ -17,7 +17,7 @@ Eine smarte 96x8 LED-Matrix-Uhr basierend auf einem ESP32 und ESPHome, vollstän
 - 📅 **Datums-Einblendung:** Automatisch jede Minute für 5 Sekunden (Sekunde :50 bis :55) mit 📅-Icon
 - 🌡️ **Home Assistant Integration:** Live-Außentemperatur direkt aus Home Assistant
 - 👾 **Expressiv- & Retro-Icons:** 16×8 Animationen, Smart-Modus (Uhrzeit & Temp), 8 Vollbild-Shows (96×8) und Web UI v3 (Pulsierendes Herz, Pac-Man, Space Invader, Kaffee mit Dampf, Sonne, etc.)
-- 🌙 **Automatischer Nachtmodus:** Einstellbare Start-/Endzeit und Dimmstufe Gedimmt oder Display AUS aktualisieren (gerne auch mit deinem neuen Web-UI-Screenshot).(inkl. echtem Blanking/Abschalten bei Stufe 0)
+- 🌙 **Automatischer Nachtmodus:** Einstellbare Start-/Endzeit, Dimmstufe oder echtes Display-AUS (Hardware-Shutdown < 2 mA)
 - 📜 **Lauftext-Modus:** Scroll-, Bounce- und Wipe-Animationen für individuelle Nachrichten aus Home Assistant
 
 ---
@@ -66,7 +66,7 @@ Lade die beiden Schriftdateien aus dem Ordner [`/fonts`](./fonts) herunter und l
 
 ### 3. Neues Gerät anlegen und YAML-Code einfügen
 1. Klicke im ESPHome Dashboard unten rechts auf den blauen Button + Gerät erstellen (oder New Device).
-2. Klicke auf Weiter (Continue) Siehe Bild in "Konfiguration erstellen ESPHome Builder – Home Assistantund" gib als Gerätenamen genau ein: max7219-esp32-reg.
+2. Klicke auf Weiter (Continue) und gib als Gerätenamen max7219-esp32-reg ein "Konfiguration erstellen ESPHome Builder – Home Assistant" und, gib als Gerätenamen genau ein: max7219-esp32-reg.
 3. Wähle als Plattform ESP32 aus.
 4. Klicke auf Fertigstellen (Skip / Finish).
 5. Es erscheint eine neue Karte für dein Gerät. Klicke auf der Karte auf Bearbeiten (Edit).

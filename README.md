@@ -16,8 +16,8 @@ Eine smarte 96x8 LED-Matrix-Uhr basierend auf einem ESP32 und ESPHome, vollstän
 - ⏰ **Große Uhrzeit:** Perfekt lesbare Zahlen mit fett gedoppeltem, blinkendem Doppelpunkt
 - 📅 **Datums-Einblendung:** Automatisch jede Minute für 5 Sekunden (Sekunde :50 bis :55) mit 📅-Icon
 - 🌡️ **Home Assistant Integration:** Live-Außentemperatur direkt aus Home Assistant
-- 👾 **Expressiv- & Retro-Icons:** 8x8 Pixel-Art Animationen (Pulsierendes Herz, Pac-Man, Space Invader, Kaffee mit Dampf, Sonne, etc.)
-- 🌙 **Automatischer Nachtmodus:** Einstellbare Start-/Endzeit und Dimmstufe (inkl. echtem Blanking/Abschalten bei Stufe 0)
+- 👾 **Expressiv- & Retro-Icons:** 16×8 Animationen, Smart-Modus (Uhrzeit & Temp), 8 Vollbild-Shows (96×8) und Web UI v3 (Pulsierendes Herz, Pac-Man, Space Invader, Kaffee mit Dampf, Sonne, etc.)
+- 🌙 **Automatischer Nachtmodus:** Einstellbare Start-/Endzeit und Dimmstufe Gedimmt oder Display AUS aktualisieren (gerne auch mit deinem neuen Web-UI-Screenshot).(inkl. echtem Blanking/Abschalten bei Stufe 0)
 - 📜 **Lauftext-Modus:** Scroll-, Bounce- und Wipe-Animationen für individuelle Nachrichten aus Home Assistant
 
 ---

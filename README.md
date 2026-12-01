@@ -96,15 +96,17 @@ A smart 96x8 LED matrix clock based on an ESP32 and ESPHome, fully integrated wi
 
 ## ✨ Features
 
-- ⏰ **Large Time:** Perfectly legible numbers with bold doubled flashing colon
-- 📅 **Date overlay:** Automatically every minute for 5 seconds (second :50 to :55) with 📅 -icon
-- 🌡️ **Home Assistant Integration:** Live outdoor temperature directly from Home Assistant
-- 👾 **Expressive & Retro Icons:** 8x8 pixel art animations (Pulsating Heart, Pac-Man, Space Invader, Coffee with Steam, Sun, etc.)
-- 🌙 **Automatic Night Mode:** Adjustable start/end time and dimming level (incl. true blanking/shutdown at level 0)
-- 📜 **Scrolling text mode:** Scroll, bounce and wipe animations for individual messages from Home Assistant
+* 🕒 **Long Time:** Perfectly readable numbers with bold doubled, blinking colon
+* 📅 **Date display:** Automatically every minute for 5 seconds (seconds: 50 to 55) with 📅 -icon
+* 🌡️ **Home Assistant Integration:** Live outdoor temperature directly from Home Assistant
+* 🧠 **Smart Mode & 16×8 Retro Icons:** Automatically adjusts the animation to time of day & outside temperature – plus 3 mood profiles, 16 individual icons (Heart, Pac-Man, Space Invader, Coffee, Sun, etc.), and 8 full-screen shows (96×8)
+* 🌐 **Modern ESPHome Web UI (v3):** Clear 4-card control directly in the browser (completely local, including live temperature status & debug log)
+* 🌙 **Automatic night mode:** Adjustable start/end time, dimmed brightness, or true display OFF (hardware shutdown below 2 mA)
+* 📜 **Scroll Text Mode:** Scroll, bounce, and swipe animations for your own messages from Home Assistant
 
 ---
 ### Product-Link
+**3× 4-piece module combined = 12 segments / 96×8 pixels**
 * **Dot matrix display MAX7219:** [Direkt-Link zu AliExpress](https://de.aliexpress.com/item/1005009023514906.html?channel=twinner)
 * **ESP32 Development Board:** [Direkt-Link zu AliExpress]( https://de.aliexpress.com/item/1005007820190456.html?channel=twinner)
   

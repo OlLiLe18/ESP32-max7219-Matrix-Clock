@@ -3,7 +3,9 @@
 Eine smarte 96x8 LED-Matrix-Uhr basierend auf einem ESP32 und ESPHome, vollständig integriert in Home Assistant.
 
 ---
+
 <img width="1195" height="896" alt="Clock max7219 (1)" src="https://github.com/OlLiLe18/ESP32-max7219-Matrix-Clock/blob/main/images/Web-UI-Screenshot.png" />
+
 ---
 
 ![Smarte ESP32 Matrix Uhr](images/MAX7219%20Smart%20Matrix%20Clock%20(1).jpg)

@@ -1,14 +1,13 @@
 ################################################################################
-#  MAX7219 ESP32 Matrix-Display (12er Kette = 96x8 Pixel)
-#  - Datums-Einblendung: Jede Minute für 5 Sek. (Sekunde 50 bis 55) mit 📅-Icon
-#  - Doppelpunkt: Original-Doppeldruck bei X=21 & X=22 (fett & leuchtstark)
-#  - Icons: Kontraststarke 8x8 Retro- & Expressiv-Grafiken bei X=87
-#  - Sofortige Helligkeitsreaktion & Nachtmodus-Sub-Dimming
-#  - Framework: Arduino (100% fehlerfrei)
+# MAX7219 ESP32-Matrixdisplay (12-Modul-Kette = 96x8 Pixel)
+# - Datumanzeige: jede Minute bei Sekunden 50 bis 55 mit einem 📅 Symbol
+# - Doppelpunkt: ursprüngliche Doppelzeichnung bei X=21 & X=22 (fett & hell)
+# - Icons: hochkontrastreiche 8x8 Retro & expressive Grafiken bei X=87
+# - Helligkeit: Wendet Home Assistant-Änderungen im nächsten 50-ms-Bild an
+# - Framework: Arduino
 ################################################################################
 
 ############################################################
-#  MAX7219 ESP32 Display (12 Module = 96x8 Matrix)
 #  Optimiert für: USB-Betrieb (Soft-Start, Hardware-Shutdown, wenig CPU-Last),
 #  Ausfallsicherheit (Redundante NTP-Server, NaN-Schutz, Flash-Schonung)
 #

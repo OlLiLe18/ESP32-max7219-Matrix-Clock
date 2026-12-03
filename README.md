@@ -69,7 +69,7 @@ Lade die beiden Schriftdateien aus dem Ordner [`/fonts`](./fonts) herunter und l
 
 ### 3. Neues Gerät anlegen und YAML-Code einfügen
 1. Klicke im ESPHome Dashboard unten rechts auf den blauen Button + Gerät erstellen (oder New Device).
-2. Klicke auf Weiter (Continue) und gib als Gerätenamen max7219-esp32-reg ein "Konfiguration erstellen ESPHome Builder – Home Assistant" und, gib als Gerätenamen genau ein: max7219-esp32-reg.
+2. Klicke auf Weiter (Continue) und gib als Gerätenamen max7219-esp32-reg ein "Konfiguration erstellen ESPHome Builder – Home Assistant" und, gib als Gerätenamen genau ein: max7219-esp32-clock.
 3. Wähle als Plattform ESP32 aus.
 4. Klicke auf Fertigstellen (Skip / Finish).
 5. Es erscheint eine neue Karte für dein Gerät. Klicke auf der Karte auf Bearbeiten (Edit).
@@ -150,11 +150,11 @@ wifi_password: "YourWLANPasswort"
 
 ### 3. Create a new device and insert YAML code
 1. In the ESPHome dashboard, click on the blue + Create Device (or New Device) button in the bottom right corner.
-2. Click on Continue See image in "Create Configuration ESPHome Builder – Home Assistant and" enter the device name exactly: max7219-esp32-reg.
+2. Click on Continue See image in "Create Configuration ESPHome Builder – Home Assistant and" enter the device name exactly: max7219-esp32-clock.
 3. Select ESP32 as the platform.
 4. Click Skip / Finish.
 5. A new map will appear for your device. Click Edit on the map.
-6. Delete all the default code in the editor and paste the complete contents of the max7219-esp32-reg.yaml file.
+6. Delete all the default code in the editor and paste the complete contents of the max7219-esp32-reg.clock file.
 7. Important: If necessary, adjust your api and ota keys or check the configuration.
 8. Customize optionally: Find the line entity_id: sensor.aussenthermometer_temperature and enter the name of your own temperature sensor from Home Assistant there.
 9. Click Save in the top right, then click Close

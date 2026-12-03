@@ -59,24 +59,6 @@ Lade die beiden Schriftdateien aus dem Ordner [`/fonts`](./fonts) herunter und l
 - `basis33.ttf`
 - `pixelmix.ttf`
 
-## 🚀 Einfache Installation mit dem ESPHome Device Builder
-
-Dank der modernen ESPHome-Oberfläche in Home Assistant ist die Einrichtung in wenigen Schritten erledigt:
-
-### 1. Schriftarten bereitstellen
-Lade die beiden Schriftdateien aus dem Ordner [`/fonts`](./fonts) herunter und lege sie in deinem Home Assistant Dateisystem unter folgendem Pfad ab:
-`/config/esphome/fonts/` (z. B. über das *File Editor*-, *Studio Code Server*- oder *Samba Share*-Add-on).
-- `basis33.ttf`
-- `pixelmix.ttf`
-
-### 2. WLAN & Zugangsdaten eintragen (Secrets)
-1. Öffne das **ESPHome Dashboard** in Home Assistant.
-2. Klicke oben rechts auf das **Drei-Punkte-Menü `⋮`** → **`Secrets`**.
-3. Stelle sicher, dass deine WLAN-Zugangsdaten dort hinterlegt sind:
-
-```yaml
-wifi_ssid: "DeinWLANName"
-wifi_password: "DeinWLANPasswort"
 ### 2. WLAN & Zugangsdaten eintragen (Secrets)
 1. Öffne das **ESPHome Dashboard** in Home Assistant.
 2. Klicke oben rechts auf das **Drei-Punkte-Menü `⋮`** $\rightarrow$ **`Secrets`**.
@@ -87,11 +69,11 @@ wifi_password: "DeinWLANPasswort"
 
 ### 3. Neues Gerät anlegen und YAML-Code einfügen
 1. Klicke im ESPHome Dashboard unten rechts auf den blauen Button + Gerät erstellen (oder New Device).
-2. Klicke auf Weiter (Continue) und gib als Gerätenamen max7219-esp32-clock ein "Konfiguration erstellen ESPHome Builder – Home Assistant" und, gib als Gerätenamen genau ein: max7219-esp32-clock.
+2. Klicke auf Weiter (Continue) und gib als Gerätenamen max7219-esp32-reg ein "Konfiguration erstellen ESPHome Builder – Home Assistant" und, gib als Gerätenamen genau ein: max7219-esp32-reg.
 3. Wähle als Plattform ESP32 aus.
 4. Klicke auf Fertigstellen (Skip / Finish).
 5. Es erscheint eine neue Karte für dein Gerät. Klicke auf der Karte auf Bearbeiten (Edit).
-6. Lösche den gesamten Standard-Code im Editor und füge den kompletten Inhalt der Datei max7219-esp32-clock.yaml ein.
+6. Lösche den gesamten Standard-Code im Editor und füge den kompletten Inhalt der Datei max7219-esp32-reg.yaml ein.
 7. Wichtig: Passe ggf. deine api- und ota-Schlüssel an bzw. überprüfe die Konfiguration.
 8. Optional anpassen: Suche die Zeile entity_id: sensor.aussenthermometer_temperature und trage dort den Namen deines eigenen Temperatursensors aus Home Assistant ein.
 9. Klicke oben rechts auf Speichern und anschließend auf Schließen
